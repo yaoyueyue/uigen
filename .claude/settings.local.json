@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm test -- src/components/chat/__tests__/ToolCallDisplay.test.tsx)",
+      "Bash(npm test -- src/components/chat)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
